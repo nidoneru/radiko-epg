@@ -2,6 +2,125 @@
 
 時刻はすべて日本時間（UTC+9）。
 
+## 週のまとめ（2026-11-23〜11-29）
+- 05時：28.6%
+- 08時：57.1%
+- 11時：28.6%
+- 14時：14.3%
+- 17時：57.1%
+- 20時：0%
+- 23時：28.6%
+- 02時：42.9%
+- 発火数：18回
+- 遅延中央値：108.5分
+- 遅延最小値：0分
+- 遅延最大値：157分
+
+## 2026-11-29（日）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ○
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ○
+- 発火時刻：
+  - 10:12:43（[#103](https://github.com/nidoneru/radiko-epg/actions/runs/46210097649)）
+  - 19:12:06（[#104](https://github.com/nidoneru/radiko-epg/actions/runs/46251134016)）
+  - 04:09:35（[#105](https://github.com/nidoneru/radiko-epg/actions/runs/46299296743)、11-30）
+- 公式発表：11-29 12:22 – 12:48 に Actions の障害「Incident with Actions」があり、Actions のパフォーマンス低下でジョブの遅延や失敗が起きる可能性があった（12:48 解決済み、約26分）。11:07枠の遅れの原因ではない（障害発生は 11:07枠の定刻より後）。
+
+## 2026-11-28（土）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ○
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ○
+- 発火時刻：
+  - 09:29:05（[#100](https://github.com/nidoneru/radiko-epg/actions/runs/46088115163)）
+  - 19:14:38（[#101](https://github.com/nidoneru/radiko-epg/actions/runs/46134237130)）
+  - 03:51:20（[#102](https://github.com/nidoneru/radiko-epg/actions/runs/46178089701)、11-29）
+
+## 2026-11-27（金）
+- 実績：
+  - 05:07 ○
+  - 08:07 ×
+  - 11:07 ○
+  - 14:07 ×
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ○
+  - 02:07 ×
+- 発火時刻：
+  - 05:05:58（[#95](https://github.com/nidoneru/radiko-epg/actions/runs/45888515844)）
+  - 11:49:23（[#97](https://github.com/nidoneru/radiko-epg/actions/runs/45930577319)）
+  - 23:55:46（[#99](https://github.com/nidoneru/radiko-epg/actions/runs/46020303907)）
+
+## 2026-11-26（木）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ○
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ×
+- 発火時刻：
+  - 09:57:02（[#93](https://github.com/nidoneru/radiko-epg/actions/runs/45732355268)）
+  - 19:44:49（[#94](https://github.com/nidoneru/radiko-epg/actions/runs/45804173594)）
+
+## 2026-11-25（水）
+- 実績：
+  - 05:07 ×
+  - 08:07 ×
+  - 11:07 ○
+  - 14:07 ×
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ○
+  - 02:07 ×
+- 発火時刻：
+  - 12:30:12（[#91](https://github.com/nidoneru/radiko-epg/actions/runs/45540413571)）
+  - 00:28:45（[#92](https://github.com/nidoneru/radiko-epg/actions/runs/45645606796)、11-26）
+- 公式発表：11-26 00:55 – 01:52 に Actions / Pages / API Requests の障害「Investigating degraded experiences across GitHub products」があり、データベースの高負荷による Actions のパフォーマンス低下を含む（01:52 解決済み、約57分）。02:07枠の直前の時間帯に重なるが、関連は未確定。
+
+## 2026-11-24（火）
+- 実績：
+  - 05:07 ○
+  - 08:07 ×
+  - 11:07 ×
+  - 14:07 ○
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ○
+- 発火時刻：
+  - 07:34:00（[#88](https://github.com/nidoneru/radiko-epg/actions/runs/45280894643)）
+  - 15:54:55（[#89](https://github.com/nidoneru/radiko-epg/actions/runs/45343991289)）
+  - 04:28:12（[#90](https://github.com/nidoneru/radiko-epg/actions/runs/45470529685)、11-25）
+
+## 2026-11-23（月）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ○
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ×
+- 発火時刻：
+  - 09:46:09（[#83](https://github.com/nidoneru/radiko-epg/actions/runs/45090705003)）
+  - 19:39:13（[#87](https://github.com/nidoneru/radiko-epg/actions/runs/45158061881)）
+- 公式発表：11-24 00:28 に Actions の更新「Code coverage uploads now flag invalid report formats」があった。カバレッジレポートが Cobertura XML 形式かどうかをチェックするようになり、対応していない形式の場合はアップロードのステップが失敗する。
+
 ## 2026-11-22（日）
 - 実績：
   - 05:07 ×
