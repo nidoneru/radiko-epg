@@ -2,6 +2,27 @@
 
 時刻はすべて日本時間（UTC+9）。
 
+### 2026-11-29 12:22 – 12:48
+**Incident with Actions**
+- 種別：障害（GitHub Status、対象：Actions）
+- 原文抜粋: "We are investigating reports of degraded performance for Actions"
+- 訳：Actions のパフォーマンス低下の報告を調査中です。ジョブの遅延や失敗が起きる可能性があります。12:48 に解決済み（発生から約26分）。
+- 公式：https://www.githubstatus.com/incidents/0fj57jwq889s
+
+### 2026-11-26 00:55 – 01:52
+**Investigating degraded experiences across GitHub products**
+- 種別：障害（GitHub Status、対象：Actions / Pages / API Requests）
+- 原文抜粋: "We are investigating reports of degraded performance for Actions and Webhooks" / "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+- 訳：Actions と Webhooks のパフォーマンス低下の報告を調査中です。データベースの高負荷による失敗増加が原因で、負荷分散の対応により回復が見られ始めています。01:52 に解決済み（発生から約57分）。
+- 公式：https://www.githubstatus.com/incidents/qn8mfv6q5hlx
+
+### 2026-11-24 00:28
+**Code coverage uploads now flag invalid report formats**
+- 種別：更新（GitHub Changelog、対象：Actions）
+- 原文抜粋: "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn't in a supported format, the upload step fails and the…"
+- 訳：GitHub Code Quality の upload-code-coverage アクションが、カバレッジレポートが Cobertura XML 形式かどうかをチェックするようになりました。対応していない形式の場合、アップロードのステップが失敗します。
+- 公式：https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats
+
 ### 2026-11-20 03:48
 **Red Hat Enterprise Linux runner images now generally available**
 - 種別：更新（GitHub Changelog、対象：Actions）
