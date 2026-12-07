@@ -2,6 +2,27 @@
 
 時刻はすべて日本時間（UTC+9）。
 
+### 2026-12-04 10:00 – 11:30
+**Incident with Actions**
+- 種別：障害（GitHub Status、対象：Actions）
+- 原文抜粋: "We are observing sporadic errors and timeouts accessing some GitHub services. We are also observing delays starting about 2% of Actions runs. We are investigating." / "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+- 訳：一部の GitHub サービスへのアクセスで散発的なエラーとタイムアウトが見られ、Actions の実行の約2%で開始の遅延が見られる。11:30 に解決済み（発生から約90分）。
+- 公式：https://www.githubstatus.com/incidents/v78mpshn6902
+
+### 2026-12-03 01:26 – 05:51
+**Incident with Webhooks and Actions**
+- 種別：障害（GitHub Status、対象：Actions / Webhooks / Issues）
+- 原文抜粋: "We are experiencing degraded performance for GitHub Actions and Notifications, and delays for webhooks, code scanning, Projects, and fine-grained personal access token creation. Some Actions workflow runs may be delayed or fail to start. We have identified a database-related cause and are working on mitigation." / "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+- 訳：GitHub Actions と通知の性能が低下し、webhook・コードスキャン・Projects・きめ細かい個人アクセストークンの作成に遅延が出ている。一部の Actions ワークフロー実行が遅延したり開始できなかったりする可能性がある。障害中に処理されなかった一部のワークフロー・トリガーイベントは自動では再送されず、手動での繰り返しが必要な場合がある。05:51 に解決済み（発生から約4時間25分）。
+- 公式：https://www.githubstatus.com/incidents/121bhnw0ptrb
+
+### 2026-12-02 22:44
+**pull_request_target enforcement begins December 2**
+- 種別：更新（GitHub Changelog、対象：Actions）
+- 原文抜粋: "Starting Wednesday, December 2, 2026, GitHub Actions will block `pull_request_target` workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly allows them."
+- 訳：2026年12月2日（水）から、GitHub Actions は対象の公開リポジトリで pull_request_target ワークフローを既定でブロックする（適用可能な GitHub Actions イベントポリシーで明示的に許可した場合を除く）。
+- 公式：https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/
+
 ### 2026-11-29 12:22 – 12:48
 **Incident with Actions**
 - 種別：障害（GitHub Status、対象：Actions）
