@@ -2,6 +2,118 @@
 
 時刻はすべて日本時間（UTC+9）。
 
+## 週のまとめ（2026-11-30〜12-06）
+- 05時：14.3%
+- 08時：57.1%
+- 11時：42.9%
+- 14時：0%
+- 17時：14.3%
+- 20時：28.6%
+- 23時：14.3%
+- 02時：14.3%
+- 発火数：13／56 回
+- 発火率：23.2%
+
+## 2026-12-06（日）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ○
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ○
+- 発火時刻：
+  - 08:07:30（[#118](https://github.com/nidoneru/radiko-epg/actions/runs/47580691294)）
+  - 19:13:22（[#119](https://github.com/nidoneru/radiko-epg/actions/runs/47637280488)）
+  - 04:12:44（[#120](https://github.com/nidoneru/radiko-epg/actions/runs/47690030043)、12-07）
+
+## 2026-12-05（土）
+- 実績：
+  - 05:07 ○
+  - 08:07 ×
+  - 11:07 ○
+  - 14:07 ×
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ○
+  - 02:07 ×
+- 発火時刻：
+  - 06:56:59（[#115](https://github.com/nidoneru/radiko-epg/actions/runs/47433492709)）
+  - 13:13:48（[#116](https://github.com/nidoneru/radiko-epg/actions/runs/47477504987)）
+  - 23:12:43（[#117](https://github.com/nidoneru/radiko-epg/actions/runs/47529226667)）
+
+## 2026-12-04（金）
+- 実績：
+  - 05:07 ×
+  - 08:07 ×
+  - 11:07 ○
+  - 14:07 ×
+  - 17:07 ×
+  - 20:07 ○
+  - 23:07 ×
+  - 02:07 ×
+- 発火時刻：
+  - 12:04:31（[#113](https://github.com/nidoneru/radiko-epg/actions/runs/47256405525)）
+  - 22:59:53（[#114](https://github.com/nidoneru/radiko-epg/actions/runs/47349276881)）
+- 公式発表：12-04 10:00 – 11:30 に Actions の障害「Incident with Actions」があり、一部の GitHub サービスへのアクセスで散発的なエラーとタイムアウトが見られ、Actions の実行の約2%で開始の遅延が見られた（11:30 解決済み、約90分）。11:07枠の時間帯に重なる。
+
+## 2026-12-03（木）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ×
+- 発火時刻：
+  - 09:18:16（[#112](https://github.com/nidoneru/radiko-epg/actions/runs/47002148442)）
+- 公式発表：12-03 01:26 – 05:51 に Actions / Webhooks / Issues の障害「Incident with Webhooks and Actions」があり、Actions の性能低下でワークフローの遅延や開始失敗が起きる可能性があった（05:51 解決済み、約4時間25分）。05:07枠の時間帯に重なる。
+
+## 2026-12-02（水）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ×
+- 発火時刻：
+  - 08:43:10（[#111](https://github.com/nidoneru/radiko-epg/actions/runs/46772416932)）
+- 公式発表：12-02 22:44 に Actions の更新「pull_request_target enforcement begins December 2」があった。2026年12月2日から、対象の公開リポジトリでは pull_request_target ワークフローが既定でブロックされる。また、12-03 01:26 – 05:51 に Actions / Webhooks / Issues の障害「Incident with Webhooks and Actions」があり、Actions の性能低下でワークフローの遅延や開始失敗が起きる可能性があった（05:51 解決済み、約4時間25分）。02:07枠の時間帯に重なる。
+
+## 2026-12-01（火）
+- 実績：
+  - 05:07 ×
+  - 08:07 ×
+  - 11:07 ○
+  - 14:07 ×
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ×
+- 発火時刻：
+  - 13:38:13（[#110](https://github.com/nidoneru/radiko-epg/actions/runs/46577150830)）
+
+## 2026-11-30（月）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ×
+  - 20:07 ○
+  - 23:07 ×
+  - 02:07 ×
+- 発火時刻：
+  - 10:53:36（[#106](https://github.com/nidoneru/radiko-epg/actions/runs/46337539760)）
+  - 20:27:42（[#109](https://github.com/nidoneru/radiko-epg/actions/runs/46409538985)）
+
 ## 週のまとめ（2026-11-23〜11-29）
 - 05時：28.6%
 - 08時：57.1%
