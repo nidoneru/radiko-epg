@@ -2,6 +2,27 @@
 
 時刻はすべて日本時間（UTC+9）。
 
+### 2026-12-11 02:16 – 02:32
+**Disruption with some GitHub services**
+- 種別：障害（GitHub Status、対象：Actions / Issues / Pull Requests）
+- 原文抜粋: "We are investigating reports of impacted performance for some GitHub services." / "Actions is experiencing degraded performance. We are continuing to investigate."
+- 訳：GitHub の一部サービスで性能への影響が報告され、調査が行われた。Pull Requests は可用性低下（後に major_outage）、Issues は可用性低下から性能低下へ、Actions は性能低下。02:32 に解決済み（発生から約16分）。
+- 公式：https://www.githubstatus.com/incidents/07jlls0lbzmr
+
+### 2026-12-11 00:47 – 00:50
+**Incident with Multiple GitHub Services**
+- 種別：障害（GitHub Status、対象：GitHub.com / Actions / APIs）
+- 原文抜粋: "user may have experienced errors across many of our services including GitHub.com, Actions, APIs"
+- 訳：00:47〜00:50 の短時間、GitHub.com・Actions・APIs を含む複数サービスでエラーが発生し得た。事後報告型のエントリで、詳細な根本原因分析は後日共有とされている。00:50 に解決済み（発生から約3分）。
+- 公式：https://www.githubstatus.com/incidents/b88q5hs9vljn
+
+### 2026-12-08 04:29 – 05:09
+**Disruption with GitHub Actions**
+- 種別：障害（GitHub Status、対象：Actions / Pages）
+- 原文抜粋: "We are investigating reports of degraded availability for Actions"
+- 訳：GitHub Actions の可用性低下と Pages の性能低下。ワークフローのキューイングや実行に失敗や遅延が出る場合があった。04:42 に対策を適用し、05:09 に解決済み（発生から約40分）。
+- 公式：https://www.githubstatus.com/incidents/53t083fsgv4t
+
 ### 2026-12-04 10:00 – 11:30
 **Incident with Actions**
 - 種別：障害（GitHub Status、対象：Actions）
