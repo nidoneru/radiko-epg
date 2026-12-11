@@ -183,6 +183,55 @@ def app_html(meta):
 """
 
 
+MANIFEST_URL = os.environ.get(
+    "MANIFEST_URL", "https://nidoneru.github.io/radiko-epg/manifest.json")
+
+
+def should_skip(now_jst, generated):
+    """保険（再試行ラダー）の打ち止め判定。
+
+    - 05:15〜08:00 に始まり、公開中 manifest の生成時刻が当日 05:00 以降 → skip
+    - 08:00〜08:40 に始まり、生成時刻が直近30分以内 → skip
+      （07:57 再試行が初発火だった場合に 08:07 本線と二重生成しないため）
+    - それ以外、生成時刻が分からない → 生成する側に倒す（skip しない）
+    """
+    if generated is None:
+        return False
+    mins = now_jst.hour * 60 + now_jst.minute
+    if 5 * 60 + 15 <= mins < 8 * 60:
+        return generated >= now_jst.replace(hour=5, minute=0, second=0,
+                                            microsecond=0)
+    if 8 * 60 <= mins < 8 * 60 + 40:
+        return generated >= now_jst - timedelta(minutes=30)
+    return False
+
+
+def check_main(event_name):
+    """生成せず、skip 判定だけを $GITHUB_OUTPUT 形式で標準出力へ出す。
+
+    判定は schedule 起点の実行だけに適用する。push / workflow_dispatch は
+    常に生成する。manifest が取れない・読めないときも生成する側に倒す。
+    """
+    skip = False
+    if event_name == "schedule":
+        generated = None
+        try:
+            url = f"{MANIFEST_URL}?t={int(datetime.now().timestamp())}"
+            req = urllib.request.Request(
+                url, headers={"User-Agent": "radiko-epg-check"})
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                manifest = json.load(resp)
+            generated = datetime.fromisoformat(manifest["generated_iso"])
+        except Exception as e:
+            print(f"check: manifest を取得できませんでした ({e})",
+                  file=sys.stderr)
+        now_jst = datetime.now(JST)
+        skip = should_skip(now_jst, generated)
+        print(f"check: now={now_jst:%Y-%m-%d %H:%M:%S} JST "
+              f"generated={generated} skip={skip}", file=sys.stderr)
+    print(f"skip={'true' if skip else 'false'}")
+
+
 def main():
     out_dir = sys.argv[1] if len(sys.argv) > 1 else "site"
     now_jst = datetime.now(JST)
@@ -240,4 +289,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "--check":
+        check_main(sys.argv[2] if len(sys.argv) > 2 else "")
+    else:
+        main()
