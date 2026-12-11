@@ -2,8 +2,14 @@ name: generate
 
 on:
   schedule:
-    # 05:07 JST を起点に3時間おき（UTCでは 20,23,2,5,8,11,14,17時）
+    # 本線: 3時間おき :07（日本時間）
     - cron: "7 2,5,8,11,14,17,20,23 * * *"
+      timezone: "Asia/Tokyo"
+    # 保険: 朝の再試行（05:17〜07:57、10分おき17枠）
+    - cron: "17,27,37,47,57 5 * * *"
+      timezone: "Asia/Tokyo"
+    - cron: "7,17,27,37,47,57 6,7 * * *"
+      timezone: "Asia/Tokyo"
   workflow_dispatch:
   push:
     branches: [main]
@@ -26,10 +32,16 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check whether generation is needed
+        id: check
+        run: python3 generate.py --check ${{ github.event_name }} >> "$GITHUB_OUTPUT"
+
       - name: Generate site
+        if: steps.check.outputs.skip != 'true'
         run: python3 generate.py site
 
       - name: Publish to gh-pages
+        if: steps.check.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -45,6 +57,7 @@ jobs:
             gh-pages
 
       - name: Enable GitHub Pages (first run only)
+        if: steps.check.outputs.skip != 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
