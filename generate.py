@@ -143,7 +143,12 @@ def app_html(meta):
 <meta property="og:description" content="radikoの番組表を、全47エリア・7日分まとめてエリア別・日別に一覧できるサイト。放送中の番組もひと目で分かります。">
 <meta property="og:url" content="https://nidoneru.github.io/radiko-epg/">
 <meta property="og:image" content="https://nidoneru.github.io/radiko-epg/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nidoneru.github.io/radiko-epg/ogp.jpg">
 {FAVICON_LINKS.format(p='')}
 <style>{CSS}</style>
 <script data-goatcounter="https://radiko-epg.goatcounter.com/count"
