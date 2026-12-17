@@ -150,6 +150,7 @@ def app_html(meta):
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image:alt" content="radiko番組表（全47エリア・7日分）">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="note:card" content="summary_large_image">
 <meta name="twitter:image" content="https://nidoneru.github.io/radiko-epg/ogp.jpg">
 {FAVICON_LINKS.format(p='')}
 <style>{CSS}</style>
