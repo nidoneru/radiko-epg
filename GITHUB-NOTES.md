@@ -2,6 +2,34 @@
 
 時刻はすべて日本時間（UTC+9）。
 
+### 2026-12-19 04:55 – 05:13
+**Incident with GitHub services**
+- 種別：障害（GitHub Status、対象：Git Operations）
+- 原文抜粋: "On December 18, starting around 19:55 UTC, some users may have encountered errors when pushing commits or using Git Large File Storage (LFS). The errors followed a network infrastructure change we made to curb abusive traffic. Error rates fell as we rolled back the change, and the rollback was complete at approximately 20:13 UTC."
+- 訳：コミットの push や Git LFS でエラーが発生した可能性がある。ネットワーク基盤変更のロールバックで解消し、05:13 に解決済み（発生から約18分）。影響度 none。
+- 公式：https://www.githubstatus.com/incidents/clgx3d626whl
+
+### 2026-12-19 04:13
+**GitHub Apps now trust Actions workflows as credentials**
+- 種別：更新（GitHub Changelog、対象：Actions）
+- 原文抜粋: "GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can use its OpenID Connect (OIDC) token as a federated credential to authenticate as an app, reducing the need to store and rotate static GitHub credentials in Actions secrets."
+- 訳：GitHub Apps が Actions ワークフロー向け workload federation に対応し、パブリックプレビューになった。信頼されたワークフローは OIDC トークンをフェデレーション資格情報としてアプリとして認証でき、静的な資格情報を Actions secrets に保存・ローテーションする必要が減る。対象は所有組織にのみインストールできるプライベートな GitHub Apps と同一組織のワークフロー。
+- 公式：https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
+
+### 2026-12-18 00:58 – 01:06
+**Incident with GitHub Services**
+- 種別：障害（GitHub Status、対象：API Requests）
+- 原文抜粋: "On December 17, 2026, between 15:58 and 16:06 UTC, a transient database infrastructure failure caused elevated error rates on github.com. During this time, users may have seen failed API requests, Git LFS errors, and failures on github.com."
+- 訳：一時的なデータベース基盤の障害で github.com のエラー率が上昇し、API リクエストの失敗、Git LFS のエラー、github.com の障害が発生した可能性がある。01:06 に解決済み（発生から約8分）。影響度 none。
+- 公式：https://www.githubstatus.com/incidents/0vblkkm11jp4
+
+### 2026-12-17 06:05 – 06:48
+**Disruption with some GitHub services due to Docker outage**
+- 種別：障害（GitHub Status、対象：Actions）
+- 原文抜粋: "We are investigating reports of users encountering errors doing Docker downloads using Actions Runners."
+- 訳：Actions Runners を使った Docker ダウンロードでエラーが発生する報告があった。06:48 に解決済み（発生から約43分）。影響度 minor。
+- 公式：https://www.githubstatus.com/incidents/d3qyz0m9fr1n
+
 ### 2026-12-11 02:16 – 02:32
 **Disruption with some GitHub services**
 - 種別：障害（GitHub Status、対象：Actions / Issues / Pull Requests）
