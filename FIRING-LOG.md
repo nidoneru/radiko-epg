@@ -2,6 +2,149 @@
 
 時刻はすべて日本時間（UTC+9）
 
+## 全体のまとめ（2026-11-12〜12-20）
+- 05時：20.5%
+- 08時：59.0%
+- 11時：25.6%
+- 14時：15.4%
+- 17時：48.7%
+- 20時：15.4%
+- 23時：23.1%
+- 02時：41.0%
+- 発火数：97／312 回
+- 発火率：31.1%
+- 最長空白：26時間46分  
+  （12月3日 9:18 → 12月4日 12:04）
+
+## 週のまとめ（2026-12-14〜20）
+- 05時：28.6%
+- 08時：71.4%
+- 11時：0%
+- 14時：57.1%
+- 17時：42.9%
+- 20時：14.3%
+- 23時：42.9%
+- 02時：57.1%
+- 発火数：22／56 回
+- 発火率：39.3%
+
+## 2026-12-20（日）
+- 実績：
+  - 05:07 ○
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ○
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ○
+  - 02:07 ×
+- 発火時刻：
+  - 08:00:16（[#208](https://github.com/nidoneru/radiko-epg/actions/runs/50551027083)）
+  - 08:49:50（[#209](https://github.com/nidoneru/radiko-epg/actions/runs/50555842436)）
+  - 10:46:35（[#210](https://github.com/nidoneru/radiko-epg/actions/runs/50566713685)）
+  - 16:52:26（[#212](https://github.com/nidoneru/radiko-epg/actions/runs/50598645187)）
+  - 23:18:50（[#215](https://github.com/nidoneru/radiko-epg/actions/runs/50636480499)）
+
+## 2026-12-19（土）
+- 実績：
+  - 05:07 ○
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ○
+  - 17:07 ×
+  - 20:07 ○
+  - 23:07 ×
+  - 02:07 ○
+- 発火時刻：
+  - 06:01:38（[#196](https://github.com/nidoneru/radiko-epg/actions/runs/50387568215)）
+  - 08:42:25（[#197](https://github.com/nidoneru/radiko-epg/actions/runs/50412381599)）
+  - 09:18:29（[#198](https://github.com/nidoneru/radiko-epg/actions/runs/50417036271)）
+  - 10:58:14（[#200](https://github.com/nidoneru/radiko-epg/actions/runs/50428603241)）
+  - 16:42:14（[#201](https://github.com/nidoneru/radiko-epg/actions/runs/50461170829)）
+  - 22:59:20（[#204](https://github.com/nidoneru/radiko-epg/actions/runs/50496037506)）
+  - 03:12:05（[#205](https://github.com/nidoneru/radiko-epg/actions/runs/50521940878)、12-20）
+
+## 2026-12-18（金）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ○
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ○
+  - 02:07 ×
+- 発火時刻：
+  - 08:29:38（[#186](https://github.com/nidoneru/radiko-epg/actions/runs/50183507559)）
+  - 09:23:54（[#188](https://github.com/nidoneru/radiko-epg/actions/runs/50191929677)）
+  - 16:59:04（[#192](https://github.com/nidoneru/radiko-epg/actions/runs/50252644554)）
+  - 23:52:08（[#194](https://github.com/nidoneru/radiko-epg/actions/runs/50319966871)）
+- 公式発表：12-19 04:13 に Actions の更新「GitHub Apps now trust Actions workflows as credentials」があった。GitHub Apps が Actions ワークフロー向け workload federation に対応し、パブリックプレビューになった。02:07枠の時間帯に重なる。
+
+## 2026-12-17（木）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ○
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ○
+- 発火時刻：
+  - 10:22:24（[#174](https://github.com/nidoneru/radiko-epg/actions/runs/49950011630)）
+  - 10:25:15（[#175](https://github.com/nidoneru/radiko-epg/actions/runs/49950432842)）
+  - 10:45:12（[#176](https://github.com/nidoneru/radiko-epg/actions/runs/49953348406)）
+  - 17:18:01（[#179](https://github.com/nidoneru/radiko-epg/actions/runs/50008661316)）
+  - 02:10:10（[#184](https://github.com/nidoneru/radiko-epg/actions/runs/50110234489)、12-18）
+- 公式発表：12-17 06:05 – 06:48 に Actions の障害「Disruption with some GitHub services due to Docker outage」があり、Actions Runners を使った Docker ダウンロードでエラーが発生する報告があった（06:48 解決済み、約43分）。また、12-18 00:58 – 01:06 に API Requests の障害「Incident with GitHub Services」があり、一時的なデータベース基盤の障害で github.com のエラー率が上昇し、API リクエストの失敗などが発生した可能性がある（01:06 解決済み、約8分）。05:07枠と23:07枠の時間帯に重なる。
+
+## 2026-12-16（水）
+- 実績：
+  - 05:07 ×
+  - 08:07 ×
+  - 11:07 ×
+  - 14:07 ○
+  - 17:07 ○
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ○
+- 発火時刻：
+  - 16:57:20（[#167](https://github.com/nidoneru/radiko-epg/actions/runs/49748476826)）
+  - 18:11:53（[#169](https://github.com/nidoneru/radiko-epg/actions/runs/49761145737)）
+  - 18:28:33（[#170](https://github.com/nidoneru/radiko-epg/actions/runs/49764207660)）
+  - 03:48:48（[#172](https://github.com/nidoneru/radiko-epg/actions/runs/49876438130)、12-17）
+
+## 2026-12-15（火）
+- 実績：
+  - 05:07 ×
+  - 08:07 ×
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ×
+  - 20:07 ×
+  - 23:07 ○
+  - 02:07 ×
+- 発火時刻：
+  - 23:56:55（[#162](https://github.com/nidoneru/radiko-epg/actions/runs/49569322302)）
+  - 23:58:33（[#163](https://github.com/nidoneru/radiko-epg/actions/runs/49569666784)）
+  - 00:21:49（[#164](https://github.com/nidoneru/radiko-epg/actions/runs/49574825784)、12-16）
+
+## 2026-12-14（月）
+- 実績：
+  - 05:07 ×
+  - 08:07 ○
+  - 11:07 ×
+  - 14:07 ×
+  - 17:07 ○
+  - 20:07 ×
+  - 23:07 ×
+  - 02:07 ○
+- 発火時刻：
+  - 08:40:39（[#150](https://github.com/nidoneru/radiko-epg/actions/runs/49180164870)）
+  - 17:58:47（[#152](https://github.com/nidoneru/radiko-epg/actions/runs/49249380204)）
+  - 18:28:05（[#153](https://github.com/nidoneru/radiko-epg/actions/runs/49254461230)）
+  - 02:11:55（[#157](https://github.com/nidoneru/radiko-epg/actions/runs/49344582711)、12-15）
 ## 全体のまとめ（2026-11-12〜12-13）
 - 05時：18.8%
 - 08時：56.3%
